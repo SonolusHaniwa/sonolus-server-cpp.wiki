@@ -22,6 +22,10 @@ Sonolus 目前处于早期开发阶段。
 
 为了便于使用者预览该服务的功能，我们搭建了一个 Sonolus Server 测试服务，网址如下：http://8.130.81.127。
 
+# 快速上手
+
+见 [预编译压缩包](https://github.com/SonolusHaniwa/sonolus-server-cpp/wiki/%E5%AE%89%E8%A3%85%E6%9C%8D%E5%8A%A1#%E9%A2%84%E7%BC%96%E8%AF%91%E5%8E%8B%E7%BC%A9%E5%8C%85)
+
 # 页面
 
 - [其他信息](./其他信息)
