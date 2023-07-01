@@ -11,3 +11,7 @@ srp 资源包 (Sonolus Resources Package)，记录了适用于 Sonolus Server �
 # 文件格式
 
 Todo
+
+# filelist
+
+Todo
