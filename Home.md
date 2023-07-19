@@ -22,6 +22,19 @@ Sonolus 目前处于早期开发阶段。
 
 为了便于使用者预览该服务的功能，我们搭建了一个 Sonolus Server 测试服务，网址如下：http://8.130.81.127。
 
+# 功能预览
+
+在 Sonolus Server 的最新版本中，我们提供了如下功能: 
+
+- 创建基本的 Sonolus Server 服务。
+- 自带官方网站风格的 Web 端图形化界面。
+- 支持从 Web 端直接创建任意组件。
+- 支持 Web 端利用 Sonolus 接口进行登录。
+- 支持从本地或远程服务器(只要能访问的都行)导出任意组件。
+- 支持导入任意 srp 或官方 scp 资源包。
+- 支持接入 [Sonolus.js](https://github.com/Sonolus/sonolus.js) 或 [Sonolus.h](https://github.com/SonolusHaniwa/sonolus.h) 来开发引擎。
+
+
 # 快速上手
 
 见 [预编译压缩包](https://github.com/SonolusHaniwa/sonolus-server-cpp/wiki/%E5%AE%89%E8%A3%85%E6%9C%8D%E5%8A%A1#%E9%A2%84%E7%BC%96%E8%AF%91%E5%8E%8B%E7%BC%A9%E5%8C%85)
