@@ -30,6 +30,7 @@ Sonolus 目前处于早期开发阶段。
 - 自带官方网站风格的 Web 端图形化界面。
 - 支持从 Web 端直接创建任意组件。
 - 支持 Web 端利用 Sonolus 接口进行登录。
+- 支持组件内容的多语言翻译以及对应翻译内容的呈现。
 - 支持从本地或远程服务器(只要能访问的都行)导出任意组件。
 - 支持导入任意 srp 或官方 scp 资源包。
 - 支持接入 [Sonolus.js](https://github.com/Sonolus/sonolus.js) 或 [Sonolus.h](https://github.com/SonolusHaniwa/sonolus.h) 来开发引擎。
